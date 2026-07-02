@@ -206,6 +206,5 @@ Database dirancang menggunakan proses normalisasi hingga **Third Normal Form (3N
 
 ### ⭐ Jangan lupa beri Star apabila repository ini bermanfaat ⭐
 
-Made with ❤️ by **Gekko S**
 
 </div>
